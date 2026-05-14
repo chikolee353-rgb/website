@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>welcome to my website</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: #f4f4f8;
+                color: #333;
+                margin: 0;
+                padding: 20px;
+                overflow-x: hidden;
+                position: relative;
+            }
+
+            .banner-image {
+                width: 100%;
+                max-width: 1200px;
+                display: block;
+                margin: 0 auto 30px auto;
+                border-radius: 20px;
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            }
+
+            /* Water Waves Animation */
+            .water-waves {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: 200px;
+                z-index: -1;
+            }
+
+            .wave {
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 200%;
+                height: 100px;
+                background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,60 C300,100 600,20 900,60 C1050,80 1200,40 1200,60 L1200,120 L0,120 Z" fill="%23667eea" opacity="0.3"></path></svg>');
+                background-size: 1200px 120px;
+                animation: wave 10s linear infinite;
+            }
+
+            .wave2 {
+                animation-delay: -2s;
+                opacity: 0.5;
+            }
+
+            .wave3 {
+                animation-delay: -4s;
+                opacity: 0.7;
+            }
+
+            @keyframes wave {
+                0% { transform: translateX(0); }
+                100% { transform: translateX(-50%); }
+            }
+
+            /* Moving Vehicles */
+            .moving-vehicles {
+                position: fixed;
+                bottom: 150px;
+                width: 100%;
+                height: 50px;
+                z-index: -1;
+            }
+
+            .vehicle {
+                position: absolute;
+                font-size: 2em;
+                animation: moveVehicle 15s linear infinite;
+            }
+
+            .car1 {
+                bottom: 10px;
+                animation-delay: 0s;
+            }
+
+            .car2 {
+                bottom: 20px;
+                animation-delay: -5s;
+                font-size: 1.8em;
+            }
+
+            .truck {
+                bottom: 5px;
+                animation-delay: -10s;
+                font-size: 2.2em;
+            }
+
+            @keyframes moveVehicle {
+                0% { left: -100px; }
+                100% { left: calc(100% + 100px); }
+            }
+
+            h1 {
+                text-align: center;
+                color: white;
+                font-size: 3em;
+                margin-bottom: 10px;
+                text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            }
+
+            p {
+                text-align: center;
+                color: white;
+                font-size: 1.2em;
+                margin-bottom: 30px;
+            }
+
+            h2 {
+                color: white;
+                border-bottom: 3px solid #ffd700;
+                padding-bottom: 10px;
+                margin-top: 40px;
+            }
+
+            .dogs-section, .movies-section {
+                background: white;
+                padding: 20px;
+                border-radius: 10px;
+                margin-bottom: 30px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            }
+
+            .login-container {
+                background: white;
+                padding: 40px;
+                border-radius: 10px;
+                margin: 20px auto;
+                max-width: 400px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            }
+
+            .login-container h2 {
+                text-align: center;
+                color: #667eea;
+                border: none;
+                margin-top: 0;
+            }
+
+            .login-container form {
+                display: flex;
+                flex-direction: column;
+            }
+
+            .login-container label {
+                color: #333;
+                font-weight: bold;
+                margin-top: 15px;
+                margin-bottom: 5px;
+            }
+
+            .login-container input {
+                padding: 10px;
+                border: 2px solid #ddd;
+                border-radius: 5px;
+                font-size: 1em;
+                transition: border-color 0.3s ease;
+            }
+
+            .login-container input:focus {
+                outline: none;
+                border-color: #667eea;
+            }
+
+            .login-container button {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 12px;
+                border: none;
+                border-radius: 5px;
+                font-size: 1.1em;
+                font-weight: bold;
+                margin-top: 20px;
+                cursor: pointer;
+                transition: transform 0.2s ease;
+            }
+
+            .login-container button:hover {
+                transform: scale(1.05);
+            }
+
+            .signup-link {
+                text-align: center;
+                margin-top: 15px;
+                color: #333 !important;
+            }
+
+            .signup-link a {
+                color: #667eea;
+                text-decoration: none;
+                font-weight: bold;
+            }
+
+            .signup-link a:hover {
+                text-decoration: underline;
+            }
+
+            .signup-container {
+                background: #f8f9ff;
+                padding: 30px;
+                border-radius: 10px;
+                margin-top: 20px;
+                border: 1px solid #dbe4ff;
+            }
+
+            .signup-message {
+                margin-top: 15px;
+                text-align: center;
+                font-weight: bold;
+            }
+
+            .share-link {
+                margin-top: 15px;
+                text-align: center;
+                font-size: 0.95em;
+                color: #555;
+            }
+
+            .confirmations-section {
+                background: white;
+                padding: 20px;
+                margin-bottom: 30px;
+                border-radius: 10px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            }
+
+            .pending-list {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            .pending-item {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 12px 15px;
+                border-bottom: 1px solid #ececec;
+            }
+
+            .confirm-btn {
+                background: #667eea;
+                color: white;
+                border: none;
+                border-radius: 6px;
+                padding: 8px 14px;
+                cursor: pointer;
+                transition: background 0.2s ease;
+            }
+
+            .confirm-btn:hover {
+                background: #4c5ac7;
+            }
+
+            .error-message {
+                background: #ff6b6b;
+                color: white;
+                padding: 12px 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+                text-align: center;
+                font-weight: bold;
+            }
+
+            .movie-player {
+                width: 100%;
+                margin: 15px 0;
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+
+            .movie-player iframe,
+            .movie-player video {
+                display: block;
+                width: 100%;
+                height: auto;
+                border: none;
+            }
+
+            .movie-poster {
+                width: 100%;
+                border-radius: 8px;
+                margin-bottom: 15px;
+            }
+
+            .apps-container {
+                max-width: 1000px;
+                margin: 0 auto;
+                padding: 40px 20px;
+            }
+
+            .apps-container h2 {
+                text-align: center;
+                color: white;
+                margin-bottom: 30px;
+                font-size: 2em;
+            }
+
+            .movies-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 20px;
+                margin-bottom: 50px;
+            }
+
+            .movie-card {
+                background: white;
+                padding: 30px 20px;
+                border-radius: 10px;
+                text-align: center;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+                transition: transform 0.3s ease;
+            }
+
+            .movie-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .movie-card h3 {
+                margin: 0 0 15px 0;
+                color: #667eea;
+                font-size: 1.3em;
+            }
+
+            .movie-card p {
+                color: #666;
+                font-size: 0.9em;
+                margin: 15px 0 0 0;
+            }
+
+            .apps-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 20px;
+                margin-bottom: 30px;
+            }
+
+            .app-card {
+                background: white;
+                padding: 30px 20px;
+                border-radius: 10px;
+                text-align: center;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+                transition: transform 0.3s ease;
+            }
+
+            .app-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .app-icon {
+                font-size: 3.5em;
+                margin-bottom: 10px;
+            }
+
+            .app-card h3 {
+                margin: 10px 0;
+                color: #667eea;
+                font-size: 1.3em;
+            }
+
+            .app-card p {
+                color: #666;
+                font-size: 0.9em;
+                margin: 10px 0;
+            }
+
+            .app-link {
+                display: inline-block;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 10px 25px;
+                border-radius: 5px;
+                text-decoration: none;
+                margin-top: 15px;
+                transition: transform 0.2s ease;
+            }
+
+            .app-link:hover {
+                transform: scale(1.05);
+            }
+
+            .logout-btn {
+                display: block;
+                margin: 30px auto 0;
+                background: #ff6b6b;
+                color: white;
+                padding: 12px 30px;
+                border: none;
+                border-radius: 5px;
+                font-size: 1em;
+                font-weight: bold;
+                cursor: pointer;
+                transition: transform 0.2s ease;
+            }
+
+            .logout-btn:hover {
+                transform: scale(1.05);
+            }
+
+            .contact-section {
+                background: white;
+                padding: 30px;
+                border-radius: 10px;
+                margin: 20px auto;
+                max-width: 500px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+                text-align: center;
+            }
+
+            .contact-section h2 {
+                color: #667eea;
+                margin-bottom: 20px;
+                font-size: 1.8em;
+            }
+
+            .contact-info {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .contact-item {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                padding: 10px;
+                background: #f8f9fa;
+                border-radius: 8px;
+            }
+
+            .contact-icon {
+                font-size: 1.5em;
+            }
+
+            .contact-text {
+                font-size: 1.1em;
+                color: #333;
+                font-weight: 500;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Animated Background Elements -->
+        <div class="water-waves">
+            <div class="wave wave1"></div>
+            <div class="wave wave2"></div>
+            <div class="wave wave3"></div>
+        </div>
+        
+        <div class="moving-vehicles">
+            <div class="vehicle car1">🚗</div>
+            <div class="vehicle car2">🚙</div>
+            <div class="vehicle truck">🚚</div>
+        </div>
+
+        <h1>WELCOME</h1>
+        <p>STYLES TV GIVES YOU EVERYTHING YOU NEED</p>
+        <img class="banner-image" src="1773959027205.jpg" alt="Alvin and the Chipmunks poster">
+
+        <div class="login-container" id="loginContainer">
+            <h2>LOGIN</h2>
+            <div id="errorMessage" class="error-message" style="display: none;"></div>
+            <form id="loginForm" onsubmit="handleLogin(event)">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+
+                <button type="submit">Sign In</button>
+                <p class="signup-link">Don't have an account? <a href="#signupSection" onclick="showSignup()">Sign up here</a></p>
+            </form>
+            <div class="signup-container" id="signupSection" style="display: none;">
+                <h2>Request Access</h2>
+                <form id="signupForm" onsubmit="handleSignup(event)">
+                    <label for="newUsername">Create a Username:</label>
+                    <input type="text" id="newUsername" name="newUsername" required>
+                    <button type="submit">Request Access</button>
+                    <p class="signup-message" id="signupMessage"></p>
+                </form>
+                <p class="share-link" id="shareLink"></p>
+                <p class="signup-link"><a href="#" onclick="showLogin()">Back to login</a></p>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <h2>Contact Me</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📱</span>
+                    <span class="contact-text">Phone: 0781656747</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <span class="contact-text">Email: chikolee353@gmail.com</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="apps-container" id="appsContainer" style="display: none;">
+            <h2>Your Movies</h2>
+            <div class="movies-grid">
+                <div class="movie-card">
+                    <h3>Inception</h3>
+                    <div class="movie-player">
+                        <iframe width="100%" height="250" src="https://www.youtube.com/embed/YoHD3LEjvIQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <p>A mind-bending sci-fi thriller about dreams within dreams</p>
+                </div>
+                <div class="movie-card">
+                    <h3>The Dark Knight</h3>
+                    <div class="movie-player">
+                        <iframe width="100%" height="250" src="https://www.youtube.com/embed/EXeTwQWrcwY" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <p>An epic Batman adventure with intense action sequences</p>
+                </div>
+                <div class="movie-card">
+                    <h3>Interstellar</h3>
+                    <div class="movie-player">
+                        <iframe width="100%" height="250" src="https://www.youtube.com/embed/zSID6PJpwMA" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <p>A stunning space odyssey exploring humanity's future</p>
+                </div>
+                <div class="movie-card">
+                    <h3>The Hangover</h3>
+                    <div class="movie-player">
+                        <iframe width="100%" height="250" src="https://www.youtube.com/embed/W4DjMW_1ZTU" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <p>A hilarious comedy about a wild Vegas adventure</p>
+                </div>
+                <div class="movie-card">
+                    <h3>Alvin and the Chipmunks</h3>
+                    <img class="movie-poster" src="1773959027205.jpg" alt="Alvin and the Chipmunks poster">
+                    <div class="movie-player">
+                        <video width="100%" height="250" controls poster="1773959027205.jpg">
+                            <source src="Alvin_and_the_Chipmunks_480P.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <p>A fun family movie featuring musical chipmunks and adventure.</p>
+                </div>
+            </div>
+
+            <div class="confirmations-section">
+                <h2>Pending Confirmations</h2>
+                <ul id="pendingList" class="pending-list"></ul>
+            </div>
+
+            <h2>Your Apps</h2>
+            <div class="apps-grid">
+                <div class="app-card">
+                    <div class="app-icon">📱</div>
+                    <h3>TikTok</h3>
+                    <p>Watch and create short videos</p>
+                    <a href="#" class="app-link">Open</a>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">💬</div>
+                    <h3>WhatsApp</h3>
+                    <p>Chat and call your friends</p>
+                    <a href="#" class="app-link">Open</a>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">👥</div>
+                    <h3>Facebook</h3>
+                    <p>Connect with people worldwide</p>
+                    <a href="#" class="app-link">Open</a>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">▶️</div>
+                    <h3>YouTube</h3>
+                    <p>Watch unlimited videos</p>
+                    <a href="#" class="app-link">Open</a>
+                </div>
+            </div>
+            <button class="logout-btn" onclick="handleLogout()">Logout</button>
+        </div>
+
+        <script>
+            function handleLogin(event) {
+                event.preventDefault();
+                const username = document.getElementById('username').value;
+                const password = document.getElementById('password').value;
+                const errorMessage = document.getElementById('errorMessage');
+                
+                // Check if credentials are correct
+                if (username === 'Leeroy' && password === '2003') {
+                    // Correct credentials - show movies
+                    document.getElementById('loginContainer').style.display = 'none';
+                    document.getElementById('appsContainer').style.display = 'block';
+                    document.querySelector('h1').textContent = 'Welcome, ' + username + '!';
+                    errorMessage.style.display = 'none';
+                    loadPendingRequests();
+                } else {
+                    // Wrong credentials - show error
+                    errorMessage.textContent = '❌ Invalid username or password. Please try again.';
+                    errorMessage.style.display = 'block';
+                    document.getElementById('loginForm').reset();
+                }
+            }
+            
+            function handleLogout() {
+                document.getElementById('loginContainer').style.display = 'block';
+                document.getElementById('appsContainer').style.display = 'none';
+                document.getElementById('loginForm').reset();
+                document.getElementById('errorMessage').style.display = 'none';
+                document.querySelector('h1').textContent = 'WELCOME';
+            }
+
+            const pendingKey = 'pendingUsers';
+            const approvedKey = 'approvedUsers';
+
+            function getPendingUsers() {
+                return JSON.parse(localStorage.getItem(pendingKey)) || [];
+            }
+
+            function savePendingUsers(users) {
+                localStorage.setItem(pendingKey, JSON.stringify(users));
+            }
+
+            function getApprovedUsers() {
+                return JSON.parse(localStorage.getItem(approvedKey)) || [];
+            }
+
+            function saveApprovedUsers(users) {
+                localStorage.setItem(approvedKey, JSON.stringify(users));
+            }
+
+            function showSignup() {
+                document.getElementById('loginForm').style.display = 'none';
+                document.getElementById('signupSection').style.display = 'block';
+                document.getElementById('signupMessage').textContent = '';
+                updateShareLink();
+            }
+
+            function showLogin() {
+                document.getElementById('signupSection').style.display = 'none';
+                document.getElementById('loginForm').style.display = 'block';
+            }
+
+            function updateShareLink() {
+                const baseUrl = window.location.href.split('#')[0];
+                const link = baseUrl + '#signupSection';
+                const shareLink = document.getElementById('shareLink');
+                if (shareLink) {
+                    shareLink.innerHTML = 'Share this link to register: <a href="' + link + '">' + link + '</a>';
+                }
+            }
+
+            function handleSignup(event) {
+                event.preventDefault();
+                const username = document.getElementById('newUsername').value.trim();
+                const message = document.getElementById('signupMessage');
+                const pendingUsers = getPendingUsers();
+                const approvedUsers = getApprovedUsers();
+
+                if (!username) {
+                    message.textContent = 'Please enter a username.';
+                    message.style.color = '#ff6b6b';
+                    return;
+                }
+
+                if (pendingUsers.includes(username) || approvedUsers.includes(username)) {
+                    message.textContent = 'This username is already requested or approved.';
+                    message.style.color = '#ff6b6b';
+                    return;
+                }
+
+                pendingUsers.push(username);
+                savePendingUsers(pendingUsers);
+                message.textContent = '✅ Your username request has been submitted. Await confirmation.';
+                message.style.color = '#2d8a4d';
+                document.getElementById('signupForm').reset();
+            }
+
+            function loadPendingRequests() {
+                const list = document.getElementById('pendingList');
+                const pendingUsers = getPendingUsers();
+
+                if (!list) return;
+
+                list.innerHTML = '';
+                if (pendingUsers.length === 0) {
+                    list.innerHTML = '<li class="pending-item">No pending user requests.</li>';
+                    return;
+                }
+
+                pendingUsers.forEach(username => {
+                    const item = document.createElement('li');
+                    item.className = 'pending-item';
+                    item.innerHTML = '<span>' + username + '</span> <button class="confirm-btn" onclick="confirmUser(\'' + username + '\')">Confirm</button>';
+                    list.appendChild(item);
+                });
+            }
+
+            function confirmUser(username) {
+                const pendingUsers = getPendingUsers().filter(user => user !== username);
+                savePendingUsers(pendingUsers);
+
+                const approvedUsers = getApprovedUsers();
+                approvedUsers.push(username);
+                saveApprovedUsers(approvedUsers);
+
+                loadPendingRequests();
+                alert(username + ' has been confirmed.');
+            }
+
+            window.addEventListener('load', function() {
+                updateShareLink();
+                if (window.location.hash === '#signupSection') {
+                    showSignup();
+                }
+            });
+
+        </script>
+    </body>
+</html>
