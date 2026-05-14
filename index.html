@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>welcome to my website</title>
+        <title>Styles TV</title>
         <style>
             body {
                 font-family: Arial, sans-serif;
-                background: #f4f4f8;
-                color: #333;
+                background: linear-gradient(180deg, #0f172a 0%, #2563eb 100%);
+                color: #f8fafc;
                 margin: 0;
                 padding: 20px;
                 overflow-x: hidden;
@@ -14,12 +14,7 @@
             }
 
             .banner-image {
-                width: 100%;
-                max-width: 1200px;
-                display: block;
-                margin: 0 auto 30px auto;
-                border-radius: 20px;
-                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+                display: none;
             }
 
             /* Water Waves Animation */
@@ -126,17 +121,20 @@
             }
 
             .login-container {
-                background: white;
+                background: rgba(255,255,255,0.18);
+                backdrop-filter: blur(10px);
                 padding: 40px;
                 border-radius: 10px;
                 margin: 20px auto;
                 max-width: 400px;
-                box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+                box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+                color: #f8fafc;
+                border: 1px solid rgba(255,255,255,0.18);
             }
 
             .login-container h2 {
                 text-align: center;
-                color: #667eea;
+                color: #dbeafe;
                 border: none;
                 margin-top: 0;
             }
@@ -147,7 +145,7 @@
             }
 
             .login-container label {
-                color: #333;
+                color: #e2e8f0;
                 font-weight: bold;
                 margin-top: 15px;
                 margin-bottom: 5px;
@@ -183,14 +181,100 @@
                 transform: scale(1.05);
             }
 
+            .robot-search {
+                margin-top: 30px;
+                padding: 20px;
+                border-radius: 12px;
+                background: rgba(255, 255, 255, 0.12);
+                border: 1px solid rgba(255, 255, 255, 0.18);
+            }
+
+            .robot-search h3 {
+                margin: 0;
+                color: #dbeafe;
+                font-size: 1.1em;
+                text-align: center;
+            }
+
+            .robot-input {
+                width: 100%;
+                padding: 12px 14px;
+                margin-top: 15px;
+                border: 1px solid rgba(255, 255, 255, 0.3);
+                border-radius: 8px;
+                background: rgba(15, 23, 42, 0.85);
+                color: #f8fafc;
+                font-size: 1em;
+                box-sizing: border-box;
+            }
+
+            .robot-input::placeholder {
+                color: #cbd5e1;
+            }
+
+            .robot-button {
+                width: 100%;
+                margin-top: 12px;
+                padding: 12px;
+                border: none;
+                border-radius: 8px;
+                background: #60a5fa;
+                color: white;
+                font-size: 1em;
+                font-weight: bold;
+                cursor: pointer;
+                transition: background 0.2s ease;
+            }
+
+            .robot-button:hover {
+                background: #3b82f6;
+            }
+
+            .robot-chat {
+                margin-top: 20px;
+                padding: 15px;
+                border-radius: 12px;
+                background: rgba(255, 255, 255, 0.1);
+                border: 1px solid rgba(255, 255, 255, 0.2);
+            }
+
+            .robot-chat h4 {
+                margin: 0 0 10px 0;
+                color: #dbeafe;
+                font-size: 1em;
+            }
+
+            .chat-messages {
+                max-height: 200px;
+                overflow-y: auto;
+                margin-bottom: 10px;
+                padding: 10px;
+                background: rgba(0,0,0,0.2);
+                border-radius: 8px;
+            }
+
+            .chat-message {
+                margin-bottom: 8px;
+                font-size: 0.9em;
+            }
+
+            .chat-user {
+                color: #60a5fa;
+                font-weight: bold;
+            }
+
+            .chat-bot {
+                color: #e2e8f0;
+            }
+
             .signup-link {
                 text-align: center;
                 margin-top: 15px;
-                color: #333 !important;
+                color: #cbd5e1 !important;
             }
 
             .signup-link a {
-                color: #667eea;
+                color: #60a5fa;
                 text-decoration: none;
                 font-weight: bold;
             }
@@ -200,11 +284,47 @@
             }
 
             .signup-container {
-                background: #f8f9ff;
+                background: rgba(255,255,255,0.1);
                 padding: 30px;
                 border-radius: 10px;
                 margin-top: 20px;
-                border: 1px solid #dbe4ff;
+                border: 1px solid rgba(255,255,255,0.2);
+            }
+
+            .signup-container h2 {
+                color: #dbeafe;
+            }
+
+            .signup-container label {
+                color: #e2e8f0;
+                font-weight: bold;
+                margin-top: 15px;
+                display: block;
+                margin-bottom: 5px;
+            }
+
+            .signup-container input {
+                width: 100%;
+                padding: 10px;
+                border: 2px solid rgba(255,255,255,0.3);
+                border-radius: 5px;
+                font-size: 1em;
+                background: rgba(15,23,42,0.85);
+                color: #f8fafc;
+                box-sizing: border-box;
+            }
+
+            .signup-container button {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 12px;
+                border: none;
+                border-radius: 5px;
+                font-size: 1.1em;
+                font-weight: bold;
+                margin-top: 20px;
+                cursor: pointer;
+                width: 100%;
             }
 
             .signup-message {
@@ -217,15 +337,25 @@
                 margin-top: 15px;
                 text-align: center;
                 font-size: 0.95em;
-                color: #555;
+                color: #cbd5e1;
+            }
+
+            .share-link a {
+                color: #60a5fa;
             }
 
             .confirmations-section {
-                background: white;
+                background: rgba(255,255,255,0.12);
                 padding: 20px;
                 margin-bottom: 30px;
                 border-radius: 10px;
                 box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+                border: 1px solid rgba(255,255,255,0.15);
+            }
+
+            .confirmations-section h2 {
+                color: #dbeafe;
+                border-color: #ffd700;
             }
 
             .pending-list {
@@ -239,7 +369,8 @@
                 align-items: center;
                 justify-content: space-between;
                 padding: 12px 15px;
-                border-bottom: 1px solid #ececec;
+                border-bottom: 1px solid rgba(255,255,255,0.15);
+                color: #e2e8f0;
             }
 
             .confirm-btn {
@@ -282,10 +413,13 @@
                 border: none;
             }
 
-            .movie-poster {
-                width: 100%;
+            .movie-coming-soon {
+                padding: 30px 15px;
+                background: rgba(15,23,42,0.5);
                 border-radius: 8px;
-                margin-bottom: 15px;
+                color: #93c5fd;
+                font-style: italic;
+                font-size: 0.95em;
             }
 
             .apps-container {
@@ -381,8 +515,270 @@
                 transition: transform 0.2s ease;
             }
 
+            .schedule-section {
+                background: rgba(255,255,255,0.12);
+                border: 1px solid rgba(255,255,255,0.18);
+                border-radius: 18px;
+                padding: 25px;
+                margin-top: 25px;
+            }
+
+            .schedule-section h2 {
+                color: #dbeafe;
+                margin-bottom: 18px;
+                text-align: center;
+            }
+
+            .schedule-grid {
+                display: grid;
+                gap: 18px;
+                grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            }
+
+            .schedule-card {
+                background: rgba(15,23,42,0.9);
+                border-radius: 16px;
+                padding: 20px;
+                box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+            }
+
+            .schedule-day {
+                font-size: 1.1em;
+                font-weight: bold;
+                color: #93c5fd;
+                margin-bottom: 10px;
+            }
+
+            .match-list {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            .match-item {
+                margin-bottom: 10px;
+                padding-bottom: 10px;
+                border-bottom: 1px solid rgba(148,163,184,0.2);
+                color: #e2e8f0;
+            }
+
+            .match-item:last-child {
+                border-bottom: none;
+                margin-bottom: 0;
+                padding-bottom: 0;
+            }
+
+            .match-time {
+                color: #60a5fa;
+                font-weight: bold;
+            }
+
+            .match-league {
+                display: block;
+                color: #cbd5e1;
+                font-size: 0.9em;
+            }
+
             .app-link:hover {
                 transform: scale(1.05);
+            }
+
+            .game-section {
+                background: rgba(255,255,255,0.12);
+                border: 1px solid rgba(255,255,255,0.18);
+                border-radius: 18px;
+                padding: 30px;
+                margin-top: 30px;
+            }
+
+            .game-section h2 {
+                color: #dbeafe;
+                text-align: center;
+                margin-bottom: 20px;
+            }
+
+            .game-grid {
+                display: grid;
+                gap: 20px;
+                grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            }
+
+            .game-card {
+                background: rgba(15, 23, 42, 0.92);
+                border-radius: 18px;
+                padding: 22px;
+                box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+                color: #e2e8f0;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                min-height: 320px;
+            }
+
+            .game-card h3 {
+                margin: 0 0 16px 0;
+                color: #93c5fd;
+            }
+
+            .aviator-area {
+                width: 100%;
+                min-height: 220px;
+                border: 2px dashed rgba(148,163,184,0.5);
+                border-radius: 18px;
+                padding: 16px;
+                background: rgba(255,255,255,0.05);
+                position: relative;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                overflow: hidden;
+                box-sizing: border-box;
+            }
+
+            .aviator-plane {
+                position: fixed;
+                font-size: 4em;
+                left: -100px;
+                top: 50%;
+                transform: translateY(-50%);
+                transition: none;
+                z-index: 1000;
+                pointer-events: none;
+            }
+
+            .aviator-multiplier {
+                position: relative;
+                font-size: 2.5em;
+                font-weight: bold;
+                color: #60a5fa;
+                margin-bottom: 10px;
+            }
+
+            .aviator-controls {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+                align-items: center;
+            }
+
+            .aviator-input {
+                width: 80%;
+                padding: 8px;
+                border: 1px solid rgba(255,255,255,0.3);
+                border-radius: 8px;
+                background: rgba(15,23,42,0.8);
+                color: #f8fafc;
+                text-align: center;
+            }
+
+            .aviator-balance {
+                font-size: 1.1em;
+                color: #e2e8f0;
+                margin-bottom: 10px;
+            }
+
+            .aviator-history {
+                margin-top: 20px;
+                width: 100%;
+                max-height: 150px;
+                overflow-y: auto;
+                background: rgba(0,0,0,0.2);
+                border-radius: 8px;
+                padding: 10px;
+                box-sizing: border-box;
+            }
+
+            .aviator-history-item {
+                font-size: 0.9em;
+                margin-bottom: 5px;
+                color: #cbd5e1;
+            }
+
+            .wheel {
+                width: 240px;
+                height: 240px;
+                border-radius: 50%;
+                border: 12px solid #60a5fa;
+                background: conic-gradient(#3b82f6 0 45deg, #60a5fa 45deg 90deg, #2563eb 90deg 135deg, #93c5fd 135deg 180deg, #1d4ed8 180deg 225deg, #60a5fa 225deg 270deg, #3b82f6 270deg 315deg, #60a5fa 315deg);
+                position: relative;
+                margin: 0 auto 18px auto;
+                transition: transform 4s cubic-bezier(0.25, 1, 0.5, 1);
+            }
+
+            .wheel::after {
+                content: '';
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                width: 22px;
+                height: 22px;
+                background: #f8fafc;
+                border-radius: 50%;
+                transform: translate(-50%, -50%);
+                box-shadow: 0 0 0 6px rgba(248,250,252,0.1);
+            }
+
+            .wheel-pointer {
+                width: 0;
+                height: 0;
+                border-left: 18px solid transparent;
+                border-right: 18px solid transparent;
+                border-bottom: 34px solid #f8fafc;
+                margin: 0 auto 10px auto;
+            }
+
+            .spin-btn {
+                background: #3b82f6;
+                color: white;
+                border: none;
+                border-radius: 12px;
+                padding: 12px 18px;
+                font-weight: bold;
+                cursor: pointer;
+                transition: transform 0.2s ease, background 0.2s ease;
+                margin-top: auto;
+                width: 100%;
+            }
+
+            .spin-btn:hover {
+                transform: translateY(-2px);
+                background: #2563eb;
+            }
+
+            .bubble-area {
+                width: 100%;
+                min-height: 220px;
+                border: 2px dashed rgba(148,163,184,0.5);
+                border-radius: 18px;
+                padding: 16px;
+                background: rgba(255,255,255,0.05);
+                position: relative;
+                overflow: hidden;
+                box-sizing: border-box;
+            }
+
+            .bubble {
+                position: absolute;
+                width: 54px;
+                height: 54px;
+                border-radius: 50%;
+                background: radial-gradient(circle at 30% 30%, rgba(147,197,253,0.95), rgba(59,130,246,0.85));
+                box-shadow: inset 0 10px 12px rgba(255,255,255,0.2), 0 8px 18px rgba(15,23,42,0.3);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: white;
+                font-weight: bold;
+                cursor: pointer;
+                user-select: none;
+            }
+
+            .bubble-score {
+                margin-top: 16px;
+                font-size: 1rem;
+                color: #e2e8f0;
             }
 
             .logout-btn {
@@ -404,19 +800,21 @@
             }
 
             .contact-section {
-                background: white;
+                background: rgba(255,255,255,0.15);
                 padding: 30px;
                 border-radius: 10px;
                 margin: 20px auto;
                 max-width: 500px;
                 box-shadow: 0 4px 6px rgba(0,0,0,0.2);
                 text-align: center;
+                border: 1px solid rgba(255,255,255,0.18);
             }
 
             .contact-section h2 {
-                color: #667eea;
+                color: #dbeafe;
                 margin-bottom: 20px;
                 font-size: 1.8em;
+                border: none;
             }
 
             .contact-info {
@@ -431,7 +829,7 @@
                 justify-content: center;
                 gap: 10px;
                 padding: 10px;
-                background: #f8f9fa;
+                background: rgba(255,255,255,0.1);
                 border-radius: 8px;
             }
 
@@ -441,7 +839,7 @@
 
             .contact-text {
                 font-size: 1.1em;
-                color: #333;
+                color: #e2e8f0;
                 font-weight: 500;
             }
         </style>
@@ -453,7 +851,7 @@
             <div class="wave wave2"></div>
             <div class="wave wave3"></div>
         </div>
-        
+
         <div class="moving-vehicles">
             <div class="vehicle car1">🚗</div>
             <div class="vehicle car2">🚙</div>
@@ -462,7 +860,6 @@
 
         <h1>WELCOME</h1>
         <p>STYLES TV GIVES YOU EVERYTHING YOU NEED</p>
-        <img class="banner-image" src="1773959027205.jpg" alt="Alvin and the Chipmunks poster">
 
         <div class="login-container" id="loginContainer">
             <h2>LOGIN</h2>
@@ -475,6 +872,18 @@
                 <input type="password" id="password" name="password" required>
 
                 <button type="submit">Sign In</button>
+                <div class="robot-search">
+                    <h3>🤖 Robo-Helper</h3>
+                    <input id="searchInput" class="robot-input" type="text" placeholder="Type what you want to search...">
+                    <button type="button" class="robot-button" onclick="robotSearch()">Ask the Robot</button>
+                    <div id="robotResponse" style="margin-top:12px; color:#cbd5e1; font-size:0.95em;">🤖 I am ready to tell you what you searched for.</div>
+                    <div class="robot-chat">
+                        <h4>💬 AI Chat</h4>
+                        <div id="chatMessages" class="chat-messages"></div>
+                        <input id="chatInput" class="robot-input" type="text" placeholder="Chat with AI...">
+                        <button type="button" class="robot-button" onclick="sendChatMessage()">Send</button>
+                    </div>
+                </div>
                 <p class="signup-link">Don't have an account? <a href="#signupSection" onclick="showSignup()">Sign up here</a></p>
             </form>
             <div class="signup-container" id="signupSection" style="display: none;">
@@ -537,13 +946,7 @@
                 </div>
                 <div class="movie-card">
                     <h3>Alvin and the Chipmunks</h3>
-                    <img class="movie-poster" src="1773959027205.jpg" alt="Alvin and the Chipmunks poster">
-                    <div class="movie-player">
-                        <video width="100%" height="250" controls poster="1773959027205.jpg">
-                            <source src="Alvin_and_the_Chipmunks_480P.mp4" type="video/mp4">
-                            Your browser does not support the video tag.
-                        </video>
-                    </div>
+                    <div class="movie-coming-soon">🎬 Video coming soon — upload the file to add it here.</div>
                     <p>A fun family movie featuring musical chipmunks and adventure.</p>
                 </div>
             </div>
@@ -559,27 +962,101 @@
                     <div class="app-icon">📱</div>
                     <h3>TikTok</h3>
                     <p>Watch and create short videos</p>
-                    <a href="#" class="app-link">Open</a>
+                    <a href="https://www.tiktok.com" class="app-link" target="_blank" rel="noopener noreferrer">Open</a>
                 </div>
                 <div class="app-card">
                     <div class="app-icon">💬</div>
                     <h3>WhatsApp</h3>
                     <p>Chat and call your friends</p>
-                    <a href="#" class="app-link">Open</a>
+                    <a href="https://web.whatsapp.com" class="app-link" target="_blank" rel="noopener noreferrer">Open</a>
                 </div>
                 <div class="app-card">
                     <div class="app-icon">👥</div>
                     <h3>Facebook</h3>
                     <p>Connect with people worldwide</p>
-                    <a href="#" class="app-link">Open</a>
+                    <a href="https://www.facebook.com" class="app-link" target="_blank" rel="noopener noreferrer">Open</a>
                 </div>
                 <div class="app-card">
                     <div class="app-icon">▶️</div>
                     <h3>YouTube</h3>
                     <p>Watch unlimited videos</p>
-                    <a href="#" class="app-link">Open</a>
+                    <a href="https://www.youtube.com" class="app-link" target="_blank" rel="noopener noreferrer">Open</a>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">📺</div>
+                    <h3>Styles TV</h3>
+                    <p>Your streaming hub for entertainment</p>
+                    <a href="#" class="app-link" onclick="openStylesTV()">Open</a>
                 </div>
             </div>
+
+            <div class="apps-container" style="margin-top: 10px;">
+                <h2>Live Soccer Streams</h2>
+                <div class="apps-grid">
+                    <div class="app-card">
+                        <div class="app-icon">⚽</div>
+                        <h3>Live Soccer TV</h3>
+                        <p>Find live soccer match listings and streaming channels.</p>
+                        <a href="https://www.livesoccertv.com" class="app-link" target="_blank" rel="noopener noreferrer">Watch</a>
+                    </div>
+                    <div class="app-card">
+                        <div class="app-icon">📺</div>
+                        <h3>ESPN+</h3>
+                        <p>Live football and match highlights from top leagues.</p>
+                        <a href="https://www.espn.com/watch/" class="app-link" target="_blank" rel="noopener noreferrer">Watch</a>
+                    </div>
+                    <div class="app-card">
+                        <div class="app-icon">🏆</div>
+                        <h3>SuperSport</h3>
+                        <p>Top African football coverage and live match broadcasts.</p>
+                        <a href="https://www.supersport.com" class="app-link" target="_blank" rel="noopener noreferrer">Watch</a>
+                    </div>
+                    <div class="app-card">
+                        <div class="app-icon">🌍</div>
+                        <h3>Sky Sports</h3>
+                        <p>Premier League and Champions League live soccer.</p>
+                        <a href="https://www.skysports.com/watch" class="app-link" target="_blank" rel="noopener noreferrer">Watch</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="schedule-section">
+                <h2>Soccer Matches This Week</h2>
+                <div id="scheduleContainer" class="schedule-grid"></div>
+            </div>
+
+            <div class="game-section">
+                <h2>SpinCity Games</h2>
+                <div class="game-grid">
+                    <div class="game-card">
+                        <div class="wheel-pointer"></div>
+                        <div id="spinWheel" class="wheel"></div>
+                        <button class="spin-btn" onclick="spinWheel()">Spin the Wheel</button>
+                        <p id="wheelResult" class="bubble-score">Click spin to see your prize.</p>
+                    </div>
+                    <div class="game-card">
+                        <h3>Bubble Pop</h3>
+                        <div id="bubbleArea" class="bubble-area"></div>
+                        <button class="spin-btn" onclick="startBubbleGame()">Start Bubble Pop</button>
+                        <p id="bubbleScore" class="bubble-score">Score: 0</p>
+                    </div>
+                    <div class="game-card">
+                        <h3>Aviator Crash Game</h3>
+                        <div id="aviatorArea" class="aviator-area">
+                            <div id="aviatorPlane" class="aviator-plane">✈️</div>
+                            <div id="aviatorMultiplier" class="aviator-multiplier">1.00x</div>
+                            <div class="aviator-controls">
+                                <div id="aviatorBalance" class="aviator-balance">Balance: $1000</div>
+                                <input id="aviatorBet" class="aviator-input" type="number" placeholder="Bet amount" min="1" max="1000">
+                                <button class="spin-btn" onclick="startAviator()">Start Bet</button>
+                                <button class="spin-btn" onclick="cashOutAviator()" id="cashOutBtn" style="display: none;">Cash Out</button>
+                            </div>
+                        </div>
+                        <div id="aviatorHistory" class="aviator-history"></div>
+                    </div>
+                </div>
+            </div>
+
             <button class="logout-btn" onclick="handleLogout()">Logout</button>
         </div>
 
@@ -589,29 +1066,90 @@
                 const username = document.getElementById('username').value;
                 const password = document.getElementById('password').value;
                 const errorMessage = document.getElementById('errorMessage');
-                
-                // Check if credentials are correct
+
                 if (username === 'Leeroy' && password === '2003') {
-                    // Correct credentials - show movies
                     document.getElementById('loginContainer').style.display = 'none';
                     document.getElementById('appsContainer').style.display = 'block';
                     document.querySelector('h1').textContent = 'Welcome, ' + username + '!';
                     errorMessage.style.display = 'none';
                     loadPendingRequests();
+                    renderSoccerSchedule();
+                    updateAviatorBalance();
                 } else {
-                    // Wrong credentials - show error
                     errorMessage.textContent = '❌ Invalid username or password. Please try again.';
                     errorMessage.style.display = 'block';
                     document.getElementById('loginForm').reset();
                 }
             }
-            
+
             function handleLogout() {
-                document.getElementById('loginContainer').style.display = 'block';
                 document.getElementById('appsContainer').style.display = 'none';
+                document.getElementById('loginContainer').style.display = 'block';
+                document.getElementById('loginForm').style.display = 'block';
+                document.getElementById('signupSection').style.display = 'none';
+                document.querySelector('h1').textContent = 'WELCOME';
                 document.getElementById('loginForm').reset();
                 document.getElementById('errorMessage').style.display = 'none';
-                document.querySelector('h1').textContent = 'WELCOME';
+            }
+
+            let chatHistory = [];
+
+            function sendChatMessage() {
+                const chatInput = document.getElementById('chatInput');
+                const message = chatInput.value.trim();
+                if (!message) return;
+                addChatMessage('You', message);
+                chatInput.value = '';
+                const response = getAIResponse(message);
+                setTimeout(function() {
+                    addChatMessage('🤖 AI', response);
+                }, 500);
+            }
+
+            function addChatMessage(sender, message) {
+                const chatMessages = document.getElementById('chatMessages');
+                const messageDiv = document.createElement('div');
+                messageDiv.className = 'chat-message';
+                messageDiv.innerHTML = '<span class="' + (sender === 'You' ? 'chat-user' : 'chat-bot') + '">' + sender + ':</span> ' + message;
+                chatMessages.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            function getAIResponse(message) {
+                const lowerMessage = message.toLowerCase();
+                if (lowerMessage.includes('hello') || lowerMessage.includes('hi')) {
+                    return 'Hello! How can I help you today?';
+                } else if (lowerMessage.includes('how are you')) {
+                    return 'I am doing well, thank you! How about you?';
+                } else if (lowerMessage.includes('what is your name')) {
+                    return 'I am Robo-Helper, your AI assistant!';
+                } else if (lowerMessage.includes('tell me a joke')) {
+                    return 'Why did the computer go to the doctor? Because it had a virus!';
+                } else if (lowerMessage.includes('weather')) {
+                    return 'I am not connected to weather services, but I hope it is nice where you are!';
+                } else if (lowerMessage.includes('time')) {
+                    return 'The current time is ' + new Date().toLocaleTimeString() + '.';
+                } else {
+                    return 'That is an interesting question! I am still learning, so I might not have the best answer. Try asking something else!';
+                }
+            }
+
+            function robotSearch() {
+                const searchInput = document.getElementById('searchInput');
+                const response = document.getElementById('robotResponse');
+                const query = searchInput.value.trim();
+                if (!query) {
+                    response.textContent = '🤖 Please type a search term so I can tell you what you want to search.';
+                    return;
+                }
+                const lowerQuery = query.toLowerCase();
+                if (lowerQuery.includes('leeroy')) {
+                    response.textContent = '🤖 Leeroy is mbare dealer.';
+                    return;
+                }
+                const fallbackUrl = 'https://www.google.com/search?q=' + encodeURIComponent(query);
+                response.textContent = '🤖 Opening Google search results for "' + query + '".';
+                window.open(fallbackUrl, '_blank');
             }
 
             const pendingKey = 'pendingUsers';
@@ -631,6 +1169,191 @@
 
             function saveApprovedUsers(users) {
                 localStorage.setItem(approvedKey, JSON.stringify(users));
+            }
+
+            function spinWheel() {
+                const wheel = document.getElementById('spinWheel');
+                const result = document.getElementById('wheelResult');
+                const prizes = [
+                    '🎉 Jackpot prize!',
+                    '⭐ 50 bonus points',
+                    '🎁 Free ticket',
+                    '💎 Special reward',
+                    '😊 Good luck next time',
+                    '🚀 Extra spin',
+                    '🔥 Hot streak',
+                    '✨ Lucky surprise'
+                ];
+                const randomIndex = Math.floor(Math.random() * prizes.length);
+                const rotation = 360 * 5 + randomIndex * 45 + 22.5;
+                wheel.style.transform = 'rotate(' + rotation + 'deg)';
+                result.textContent = '🤖 Spinning...';
+                setTimeout(function() {
+                    result.textContent = '🤖 ' + prizes[randomIndex];
+                }, 4200);
+            }
+
+            function startBubbleGame() {
+                const bubbleArea = document.getElementById('bubbleArea');
+                const scoreLabel = document.getElementById('bubbleScore');
+                bubbleArea.innerHTML = '';
+                let score = 0;
+                scoreLabel.textContent = 'Score: 0';
+                for (let i = 0; i < 10; i++) {
+                    const bubble = document.createElement('div');
+                    bubble.className = 'bubble';
+                    bubble.textContent = 'POP';
+                    bubble.style.left = Math.random() * (bubbleArea.clientWidth - 60) + 'px';
+                    bubble.style.top = Math.random() * (bubbleArea.clientHeight - 60) + 'px';
+                    bubble.addEventListener('click', function() {
+                        score += 1;
+                        scoreLabel.textContent = 'Score: ' + score;
+                        bubble.remove();
+                    });
+                    bubbleArea.appendChild(bubble);
+                }
+                const info = document.createElement('div');
+                info.className = 'bubble-score';
+                info.textContent = 'Tap each bubble to score points!';
+                bubbleArea.appendChild(info);
+            }
+
+            let aviatorBalance = 1000;
+            let aviatorBet = 0;
+            let aviatorMultiplier = 1.00;
+            let aviatorInterval;
+            let aviatorCrashed = false;
+            let aviatorHistory = [];
+
+            const soccerSchedule = {
+                Monday: [
+                    {time: '15:00', home: 'Manchester City', away: 'Liverpool', league: 'Premier League'},
+                    {time: '18:00', home: 'Real Madrid', away: 'Barcelona', league: 'La Liga'}
+                ],
+                Tuesday: [
+                    {time: '14:30', home: 'Paris Saint-Germain', away: 'Marseille', league: 'Ligue 1'},
+                    {time: '20:00', home: 'AC Milan', away: 'Juventus', league: 'Serie A'}
+                ],
+                Wednesday: [
+                    {time: '17:45', home: 'Bayern Munich', away: 'Borussia Dortmund', league: 'Bundesliga'},
+                    {time: '20:00', home: 'Chelsea', away: 'Arsenal', league: 'Premier League'}
+                ],
+                Thursday: [
+                    {time: '19:00', home: 'Atletico Madrid', away: 'Sevilla', league: 'La Liga'},
+                    {time: '21:00', home: 'Newcastle', away: 'Tottenham', league: 'Premier League'}
+                ],
+                Friday: [
+                    {time: '16:00', home: 'PSV Eindhoven', away: 'Ajax', league: 'Eredivisie'},
+                    {time: '20:30', home: 'Lyon', away: 'Lille', league: 'Ligue 1'}
+                ],
+                Saturday: [
+                    {time: '14:00', home: 'Everton', away: 'Manchester United', league: 'Premier League'},
+                    {time: '18:00', home: 'Napoli', away: 'Inter Milan', league: 'Serie A'}
+                ],
+                Sunday: [
+                    {time: '13:30', home: 'Tottenham', away: 'Manchester City', league: 'Premier League'},
+                    {time: '18:30', home: 'Liverpool', away: 'Chelsea', league: 'Premier League'}
+                ]
+            };
+
+            function renderSoccerSchedule() {
+                const container = document.getElementById('scheduleContainer');
+                if (!container) return;
+                container.innerHTML = '';
+                Object.keys(soccerSchedule).forEach(function(day) {
+                    const card = document.createElement('div');
+                    card.className = 'schedule-card';
+                    const dayHeader = document.createElement('div');
+                    dayHeader.className = 'schedule-day';
+                    dayHeader.textContent = day;
+                    card.appendChild(dayHeader);
+                    const list = document.createElement('ul');
+                    list.className = 'match-list';
+                    soccerSchedule[day].forEach(function(match) {
+                        const item = document.createElement('li');
+                        item.className = 'match-item';
+                        item.innerHTML = '<span class="match-time">' + match.time + '</span> - ' + match.home + ' vs ' + match.away + '<span class="match-league">' + match.league + '</span>';
+                        list.appendChild(item);
+                    });
+                    card.appendChild(list);
+                    container.appendChild(card);
+                });
+            }
+
+            function updateAviatorBalance() {
+                document.getElementById('aviatorBalance').textContent = 'Balance: $' + aviatorBalance;
+            }
+
+            function startAviator() {
+                const betInput = document.getElementById('aviatorBet');
+                const betAmount = parseFloat(betInput.value);
+                if (isNaN(betAmount) || betAmount < 1 || betAmount > aviatorBalance) {
+                    alert('Invalid bet amount!');
+                    return;
+                }
+                aviatorBet = betAmount;
+                aviatorBalance -= aviatorBet;
+                updateAviatorBalance();
+                aviatorMultiplier = 1.00;
+                aviatorCrashed = false;
+                const plane = document.getElementById('aviatorPlane');
+                plane.style.left = '-100px';
+                plane.style.transition = 'none';
+                plane.style.transform = 'translateY(-50%)';
+                document.getElementById('aviatorMultiplier').textContent = aviatorMultiplier.toFixed(2) + 'x';
+                document.getElementById('cashOutBtn').style.display = 'block';
+                let position = -100;
+                aviatorInterval = setInterval(function() {
+                    position += 5;
+                    plane.style.left = position + 'px';
+                    aviatorMultiplier += 0.01;
+                    document.getElementById('aviatorMultiplier').textContent = aviatorMultiplier.toFixed(2) + 'x';
+                    if (position > window.innerWidth) {
+                        crashAviator();
+                    }
+                    if (Math.random() < 0.005) {
+                        crashAviator();
+                    }
+                }, 50);
+            }
+
+            function cashOutAviator() {
+                if (aviatorCrashed) return;
+                clearInterval(aviatorInterval);
+                const winnings = aviatorBet * aviatorMultiplier;
+                aviatorBalance += winnings;
+                updateAviatorBalance();
+                aviatorHistory.push('Leeroy bet $' + aviatorBet + ' - Won $' + winnings.toFixed(2) + ' at ' + aviatorMultiplier.toFixed(2) + 'x');
+                updateAviatorHistory();
+                document.getElementById('cashOutBtn').style.display = 'none';
+                document.getElementById('aviatorMultiplier').textContent = 'Cashed out at ' + aviatorMultiplier.toFixed(2) + 'x!';
+            }
+
+            function crashAviator() {
+                clearInterval(aviatorInterval);
+                aviatorCrashed = true;
+                document.getElementById('aviatorMultiplier').textContent = 'CRASHED!';
+                const plane = document.getElementById('aviatorPlane');
+                plane.style.transition = 'transform 1s ease';
+                plane.style.transform = 'translateY(200px) rotate(90deg)';
+                setTimeout(function() {
+                    plane.style.transform = 'translateY(-50%) rotate(0deg)';
+                    plane.style.left = '-100px';
+                }, 1000);
+                aviatorHistory.push('Leeroy bet $' + aviatorBet + ' - Lost $' + aviatorBet + ' (crashed at ' + aviatorMultiplier.toFixed(2) + 'x)');
+                updateAviatorHistory();
+                document.getElementById('cashOutBtn').style.display = 'none';
+            }
+
+            function updateAviatorHistory() {
+                const historyDiv = document.getElementById('aviatorHistory');
+                historyDiv.innerHTML = '';
+                aviatorHistory.slice(-5).forEach(function(item) {
+                    const div = document.createElement('div');
+                    div.className = 'aviator-history-item';
+                    div.textContent = item;
+                    historyDiv.appendChild(div);
+                });
             }
 
             function showSignup() {
@@ -683,16 +1406,13 @@
             function loadPendingRequests() {
                 const list = document.getElementById('pendingList');
                 const pendingUsers = getPendingUsers();
-
                 if (!list) return;
-
                 list.innerHTML = '';
                 if (pendingUsers.length === 0) {
                     list.innerHTML = '<li class="pending-item">No pending user requests.</li>';
                     return;
                 }
-
-                pendingUsers.forEach(username => {
+                pendingUsers.forEach(function(username) {
                     const item = document.createElement('li');
                     item.className = 'pending-item';
                     item.innerHTML = '<span>' + username + '</span> <button class="confirm-btn" onclick="confirmUser(\'' + username + '\')">Confirm</button>';
@@ -701,15 +1421,17 @@
             }
 
             function confirmUser(username) {
-                const pendingUsers = getPendingUsers().filter(user => user !== username);
+                const pendingUsers = getPendingUsers().filter(function(user) { return user !== username; });
                 savePendingUsers(pendingUsers);
-
                 const approvedUsers = getApprovedUsers();
                 approvedUsers.push(username);
                 saveApprovedUsers(approvedUsers);
-
                 loadPendingRequests();
                 alert(username + ' has been confirmed.');
+            }
+
+            function openStylesTV() {
+                alert('🎬 Welcome to Styles TV!\n\nYour premium streaming platform featuring:\n✓ Movies\n✓ TV Shows\n✓ Live Sports\n✓ Gaming Content\n\nEnjoy unlimited entertainment!');
             }
 
             window.addEventListener('load', function() {
@@ -718,7 +1440,6 @@
                     showSignup();
                 }
             });
-
         </script>
     </body>
 </html>
